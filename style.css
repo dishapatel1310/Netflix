@@ -17,13 +17,28 @@
     font-size: 50px;
     align-items: self-start;
     margin-left: 300px;
+    display: flex;
+    justify-content: space-between ;
    
 }
-.opt12{
+
+.nav-menu{
+    margin-right: 10%;
+    display: flex;
+    flex-direction: row;
+
+    /* justify-content: space-around; */
+
+}
+.nav-option{
+    margin-right: 10px;
+
+}
+/* .opt12{
 
     margin-left:1000px;
     font-size: 20px;
-}
+} */
 .sing{
     background-color: red;
     color: white;
@@ -101,6 +116,7 @@ color: white;
    
 
 }
+
 .box:hover{
     transform:translateY(7px);
     cursor: pointer;
@@ -170,9 +186,25 @@ h3{
 .btn4{
     color: white;
       padding: 30px;
-    font-size: 50px;
+    /* font-size: 50px; */
     /* margin-left: 10px; */
     background-color: black;
+}
+
+.opt12{
+    padding: 05px;
+}
+
+.boot{
+    padding: 10px;
+    background: red;
+    color: white;
+    border-radius: 10px;
+
+}
+.boot:hover{
+    background-color: white;
+    color: black;
 }
 .netflix{
     background-color: black;
@@ -183,12 +215,12 @@ h3{
     width:1500px;
     height: 50px;
     background-color: #3C3D37;
-  /* column-gap: 50px; */
+
     display: flex;
 margin-left: 100px;
     justify-content: space-between;
     padding: 10px;
-    /* transition-timing-function: ease-out; */
+
     margin-bottom: 10px;
   
 }
@@ -196,7 +228,7 @@ margin-left: 100px;
     transform:translatex(7px);
     cursor: pointer;
     transition-timing-function: ease-out;
-      /* transition: width 2s, height 4s; */
+
 }
 .fa-plus{
  color: white;
@@ -235,6 +267,9 @@ h1{
   width: 500px;      
   margin-left: 600px;
   border-radius: 10px;
+
+}
+.opt12{
 
 }
 .streetdance3{
